@@ -1,0 +1,15 @@
+﻿@model ATMotors.Data.Models.Event
+@{
+    ViewData["Title"] = "Chi tiết sự kiện";
+}
+
+<div class="card shadow">
+    <img src="@Model.ImageUrl" class="card-img-top" alt="@Model.Title" />
+    <div class="card-body">
+        <h3 class="card-title">@Model.Title</h3>
+        <p><strong>📅 Ngày:</strong> @Model.StartDate.ToString("dd/MM/yyyy")</p>
+        <p><strong>📍 Địa điểm:</strong> @Model.Location</p>
+        <p>@Model.Description</p>
+        <a asp-action="Index" class="btn btn-secondary">Quay lại danh sách</a>
+    </div>
+</div>

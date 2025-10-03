@@ -1,0 +1,33 @@
+.card-title {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.card-img-top {
+    padding: 10px;
+    background-color: #f9f9f9;
+}
+.login-left {
+    background-image: url('/images/login-banner.jpg');
+    background-size: cover;
+    background-position: center;
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .login-left {
+        display: block;
+    }
+}
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}

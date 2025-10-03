@@ -1,0 +1,58 @@
+﻿@model IEnumerable<ATMotors.Data.Models.Car>
+
+@{
+    ViewData["Title"] = "Quản lý xe";
+}
+
+<h2 class="mb-4">Quản lý xe</h2>
+
+<a asp-controller="AdminCars" asp-action="Create" class="btn btn-success mb-3">
+    + Thêm xe
+</a>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Tên xe</th>
+            <th>Hãng</th>
+            <th>Giá</th>
+            <th>Hình ảnh</th>
+            <th>Thao tác</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Any())
+        {
+            foreach (var car in Model)
+            {
+                <tr>
+                    <td>@car.Name</td>
+                    
+                    <td>@string.Format("{0:N0} VNĐ", car.Price)</td>
+                    <td>
+                        <img src="@car.ImageUrl" alt="@car.Name" style="width:100px; height:auto;" />
+                    </td>
+                    <td>
+                        <a asp-controller="AdminCars" asp-action="Details" asp-route-id="@car.Id" class="btn btn-info btn-sm">
+                            Xem
+                        </a>
+                        <a asp-controller="AdminCars" asp-action="Edit" asp-route-id="@car.Id" class="btn btn-warning btn-sm">
+                            Sửa
+                        </a>
+                        <a asp-controller="AdminCars" asp-action="Delete" asp-route-id="@car.Id"
+                           onclick="return confirm('Bạn có chắc muốn xóa xe này?');"
+                           class="btn btn-danger btn-sm">
+                            Xóa
+                        </a>
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="5" class="text-center">Chưa có xe nào</td>
+            </tr>
+        }
+    </tbody>
+</table>

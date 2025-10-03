@@ -1,0 +1,49 @@
+﻿@model List<ATMotors.Data.Models.Car>
+@{
+    ViewData["Title"] = "MoTors";
+    var isLoggedIn = Context.Session.GetString("Username") != null;
+}
+
+<h2 class="mb-4">Danh sách xe</h2>
+@if (TempData["OrderSuccess"] != null)
+{
+    <div class="alert alert-success">@TempData["OrderSuccess"]</div>
+}
+
+@if (!Model.Any())
+{
+    <p>Không có xe nào.</p>
+}
+else
+{
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+        @foreach (var car in Model)
+        {
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="@car.ImageUrl" class="card-img-top" alt="@car.Name" style="height: 180px; object-fit: contain;" />
+
+                    <div class="card-body d-flex flex-column text-center">
+                        <h5 class="card-title">@car.Name</h5>
+
+                        @if (car.IsNew)
+                        {
+                            <span class="badge bg-danger mb-2">MỚI</span>
+                        }
+
+                        <p class="card-text text-muted">
+                            Giá từ: <strong>@string.Format("{0:N0}", car.Price)</strong> VNĐ
+                        </p>
+
+                        @if (isLoggedIn)
+                        {
+                            <a asp-action="Details" asp-route-id="@car.Id" class="btn btn-outline-primary mt-auto">
+                                Xem chi tiết
+                            </a>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

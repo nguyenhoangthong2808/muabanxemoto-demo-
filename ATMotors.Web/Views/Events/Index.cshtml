@@ -1,0 +1,25 @@
+﻿@model IEnumerable<ATMotors.Data.Models.Event>
+@{
+    ViewData["Title"] = "Sự kiện";
+}
+
+<h2 class="mb-4 text-center">Các sự kiện sắp diễn ra</h2>
+
+<div class="row">
+    @foreach (var ev in Model)
+    {
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow">
+                <img src="@ev.ImageUrl" class="card-img-top" alt="@ev.Title" />
+                <div class="card-body">
+                    <h5 class="card-title">@ev.Title</h5>
+                    <p class="card-text">
+                        📅 @ev.StartDate.ToString("dd/MM/yyyy")<br />
+                        📍 @ev.Location
+                    </p>
+                    <a asp-action="Details" asp-route-id="@ev.Id" class="btn btn-primary">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+    }
+</div>

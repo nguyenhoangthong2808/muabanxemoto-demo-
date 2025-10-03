@@ -1,0 +1,8 @@
+﻿@model ATMotors.Data.Models.Car
+<h2>Thêm xe mới</h2>
+<form asp-action="Create" method="post">
+    <input asp-for="Name" class="form-control mb-2" placeholder="Tên xe" />
+    <input asp-for="ImageUrl" class="form-control mb-2" placeholder="Ảnh (URL)" />
+    <input asp-for="Price" class="form-control mb-2" placeholder="Giá" />
+    <button class="btn btn-primary">Lưu</button>
+</form>

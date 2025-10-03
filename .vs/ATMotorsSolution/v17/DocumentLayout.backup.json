@@ -1,0 +1,452 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\do an\\phantan\\ATMotorsSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A98A0B38-21A6-451B-BADA-11658CC5BB76}|ATMotors.API\\ATMotors.API.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98A0B38-21A6-451B-BADA-11658CC5BB76}|ATMotors.API\\ATMotors.API.csproj|solutionrelative:atmotors.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98A0B38-21A6-451B-BADA-11658CC5BB76}|ATMotors.API\\ATMotors.API.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.api\\services\\firebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98A0B38-21A6-451B-BADA-11658CC5BB76}|ATMotors.API\\ATMotors.API.csproj|solutionrelative:atmotors.api\\services\\firebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98A0B38-21A6-451B-BADA-11658CC5BB76}|ATMotors.API\\ATMotors.API.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.api\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98A0B38-21A6-451B-BADA-11658CC5BB76}|ATMotors.API\\ATMotors.API.csproj|solutionrelative:atmotors.api\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98A0B38-21A6-451B-BADA-11658CC5BB76}|ATMotors.API\\ATMotors.API.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.api\\controllers\\revenuecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98A0B38-21A6-451B-BADA-11658CC5BB76}|ATMotors.API\\ATMotors.API.csproj|solutionrelative:atmotors.api\\controllers\\revenuecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\services\\carapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\services\\carapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98A0B38-21A6-451B-BADA-11658CC5BB76}|ATMotors.API\\ATMotors.API.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.api\\atmotors.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A98A0B38-21A6-451B-BADA-11658CC5BB76}|ATMotors.API\\ATMotors.API.csproj|solutionrelative:atmotors.api\\atmotors.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33F6B573-73CC-4B39-BDC5-1262DA1CB60C}|ATMotors.Data\\ATMotors.Data.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.data\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33F6B573-73CC-4B39-BDC5-1262DA1CB60C}|ATMotors.Data\\ATMotors.Data.csproj|solutionrelative:atmotors.data\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33F6B573-73CC-4B39-BDC5-1262DA1CB60C}|ATMotors.Data\\ATMotors.Data.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.data\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33F6B573-73CC-4B39-BDC5-1262DA1CB60C}|ATMotors.Data\\ATMotors.Data.csproj|solutionrelative:atmotors.data\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33F6B573-73CC-4B39-BDC5-1262DA1CB60C}|ATMotors.Data\\ATMotors.Data.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.data\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33F6B573-73CC-4B39-BDC5-1262DA1CB60C}|ATMotors.Data\\ATMotors.Data.csproj|solutionrelative:atmotors.data\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33F6B573-73CC-4B39-BDC5-1262DA1CB60C}|ATMotors.Data\\ATMotors.Data.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.data\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33F6B573-73CC-4B39-BDC5-1262DA1CB60C}|ATMotors.Data\\ATMotors.Data.csproj|solutionrelative:atmotors.data\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98A0B38-21A6-451B-BADA-11658CC5BB76}|ATMotors.API\\ATMotors.API.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98A0B38-21A6-451B-BADA-11658CC5BB76}|ATMotors.API\\ATMotors.API.csproj|solutionrelative:atmotors.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\services\\userapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\services\\userapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\views\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\views\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\views\\events\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\views\\events\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\controllers\\promotionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\controllers\\promotionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|d:\\do an\\phantan\\atmotorssolution\\atmotors.web\\views\\promotions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{66395D79-6239-4B51-A7E5-27D601BED513}|ATMotors.Web\\ATMotors.Web.csproj|solutionrelative:atmotors.web\\views\\promotions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.API\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "ATMotors.API\\Controllers\\CarsController.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.API\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "ATMotors.API\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:25:41.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Data\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ATMotors.Data\\Models\\User.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Data\\Models\\User.cs",
+              "RelativeToolTip": "ATMotors.Data\\Models\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T13:25:42.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserApiClient.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Services\\UserApiClient.cs",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Services\\UserApiClient.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Services\\UserApiClient.cs",
+              "RelativeToolTip": "ATMotors.Web\\Services\\UserApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T13:10:00.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "ATMotors.API\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "ATMotors.API\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T13:07:26.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "ATMotors.Web\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T12:44:13.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ATMotors.Web\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwBQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T12:43:01.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "ATMotors.Web\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T12:34:51.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.API\\Program.cs",
+              "RelativeDocumentMoniker": "ATMotors.API\\Program.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.API\\Program.cs",
+              "RelativeToolTip": "ATMotors.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:18:40.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Controllers\\CarsController.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "ATMotors.Web\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:27:45.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RevenueController.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.API\\Controllers\\RevenueController.cs",
+              "RelativeDocumentMoniker": "ATMotors.API\\Controllers\\RevenueController.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.API\\Controllers\\RevenueController.cs",
+              "RelativeToolTip": "ATMotors.API\\Controllers\\RevenueController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:03:42.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FirebaseService.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.API\\Services\\FirebaseService.cs",
+              "RelativeDocumentMoniker": "ATMotors.API\\Services\\FirebaseService.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.API\\Services\\FirebaseService.cs",
+              "RelativeToolTip": "ATMotors.API\\Services\\FirebaseService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T13:26:43.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ATMotors.API",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.API\\ATMotors.API.csproj",
+              "RelativeDocumentMoniker": "ATMotors.API\\ATMotors.API.csproj",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.API\\ATMotors.API.csproj",
+              "RelativeToolTip": "ATMotors.API\\ATMotors.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-01T12:25:31.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CarApiClient.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Services\\CarApiClient.cs",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Services\\CarApiClient.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Services\\CarApiClient.cs",
+              "RelativeToolTip": "ATMotors.Web\\Services\\CarApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:26:16.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Contact\\Index.cshtml",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Views\\Contact\\Index.cshtml",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Contact\\Index.cshtml",
+              "RelativeToolTip": "ATMotors.Web\\Views\\Contact\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T12:14:36.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Program.cs",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Program.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Program.cs",
+              "RelativeToolTip": "ATMotors.Web\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:00:35.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Car.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Data\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "ATMotors.Data\\Models\\Car.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Data\\Models\\Car.cs",
+              "RelativeToolTip": "ATMotors.Data\\Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:19:31.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Event.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Data\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "ATMotors.Data\\Models\\Event.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Data\\Models\\Event.cs",
+              "RelativeToolTip": "ATMotors.Data\\Models\\Event.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:19:32.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Data\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ATMotors.Data\\Models\\Order.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Data\\Models\\Order.cs",
+              "RelativeToolTip": "ATMotors.Data\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:19:34.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Controllers\\ContactController.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "ATMotors.Web\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T12:14:12.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ATMotors.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ATMotors.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-23T11:55:11.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Events\\Index.cshtml",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Views\\Events\\Index.cshtml",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Events\\Index.cshtml",
+              "RelativeToolTip": "ATMotors.Web\\Views\\Events\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T10:42:19.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Controllers\\EventsController.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "ATMotors.Web\\Controllers\\EventsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:25:28.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Promotions\\Index.cshtml",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Views\\Promotions\\Index.cshtml",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Promotions\\Index.cshtml",
+              "RelativeToolTip": "ATMotors.Web\\Views\\Promotions\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T06:29:27.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ATMotors.Web\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:10:12.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PromotionsController.cs",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Controllers\\PromotionsController.cs",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Controllers\\PromotionsController.cs",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Controllers\\PromotionsController.cs",
+              "RelativeToolTip": "ATMotors.Web\\Controllers\\PromotionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:52:43.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ATMotors.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwDUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T02:19:23.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Events\\Details.cshtml",
+              "RelativeDocumentMoniker": "ATMotors.Web\\Views\\Events\\Details.cshtml",
+              "ToolTip": "D:\\do an\\phantan\\ATMotorsSolution\\ATMotors.Web\\Views\\Events\\Details.cshtml",
+              "RelativeToolTip": "ATMotors.Web\\Views\\Events\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T07:34:17.974Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

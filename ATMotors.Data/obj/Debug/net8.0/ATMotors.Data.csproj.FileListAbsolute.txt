@@ -1,0 +1,12 @@
+D:\do an\phantan\ATMotorsSolution\ATMotors.Data\bin\Debug\net8.0\ATMotors.Data.deps.json
+D:\do an\phantan\ATMotorsSolution\ATMotors.Data\bin\Debug\net8.0\ATMotors.Data.dll
+D:\do an\phantan\ATMotorsSolution\ATMotors.Data\bin\Debug\net8.0\ATMotors.Data.pdb
+D:\do an\phantan\ATMotorsSolution\ATMotors.Data\obj\Debug\net8.0\ATMotors.Data.csproj.AssemblyReference.cache
+D:\do an\phantan\ATMotorsSolution\ATMotors.Data\obj\Debug\net8.0\ATMotors.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\do an\phantan\ATMotorsSolution\ATMotors.Data\obj\Debug\net8.0\ATMotors.Data.AssemblyInfoInputs.cache
+D:\do an\phantan\ATMotorsSolution\ATMotors.Data\obj\Debug\net8.0\ATMotors.Data.AssemblyInfo.cs
+D:\do an\phantan\ATMotorsSolution\ATMotors.Data\obj\Debug\net8.0\ATMotors.Data.csproj.CoreCompileInputs.cache
+D:\do an\phantan\ATMotorsSolution\ATMotors.Data\obj\Debug\net8.0\ATMotors.Data.dll
+D:\do an\phantan\ATMotorsSolution\ATMotors.Data\obj\Debug\net8.0\refint\ATMotors.Data.dll
+D:\do an\phantan\ATMotorsSolution\ATMotors.Data\obj\Debug\net8.0\ATMotors.Data.pdb
+D:\do an\phantan\ATMotorsSolution\ATMotors.Data\obj\Debug\net8.0\ref\ATMotors.Data.dll

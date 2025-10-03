@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<!-- Video banner -->
+<div class="text-center mb-5">
+    <video autoplay muted loop playsinline class="w-100 rounded shadow" style="max-height: 480px; object-fit: cover;">
+        <source src="/videos/banner.mp4" type="video/mp4">
+        Trình duyệt của bạn không hỗ trợ video.
+    </video>
+</div>
+<!-- Giới thiệu -->
+<div class="container text-center mb-5">
+    <h2 class="fw-bold">Chào mừng đến với AT Motors!</h2>
+    <p class="lead mt-3">
+        Chúng tôi chuyên cung cấp các dòng xe phân khối lớn chính hãng từ Honda với chất lượng cao, giá cả minh bạch, giao dịch nhanh chóng.
+    </p>
+    <a class="btn btn-primary btn-lg mt-3" asp-controller="Cars" asp-action="Index">
+        Xem các dòng xe <i class="fas fa-arrow-right ms-2"></i>
+    </a>
+</div>
+
+<!-- 3 ảnh nổi bật -->
+<div class="container">
+    <div class="row text-center">
+        <div class="col-md-4 mb-4">
+            <img src="/images/home/highlight1.jpg" class="img-fluid rounded mb-2" />
+            <h5>Xe Mới Nhất</h5>
+            <p>Luôn cập nhật các mẫu xe đời mới, kiểu dáng hiện đại.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+            <img src="/images/home/highlight2.jpg" class="img-fluid rounded mb-2" />
+            <h5>Giao Dịch Uy Tín</h5>
+            <p>Cam kết giá chuẩn hãng và chính sách bảo hành rõ ràng.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+            <img src="/images/home/highlight3.jpg" class="img-fluid rounded mb-2" />
+            <h5>Hỗ Trợ 24/7</h5>
+            <p>Đội ngũ sẵn sàng tư vấn và giải đáp mọi thắc mắc.</p>
+        </div>
+    </div>
+</div>
